@@ -9,6 +9,7 @@
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
+- [Laura Obare] (https://github.com/LorraObare) - So happy to make my first ever contribution!! Kenya to the world!
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
